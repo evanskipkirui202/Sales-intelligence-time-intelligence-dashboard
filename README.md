@@ -169,5 +169,5 @@ Data Analyst
 **Skills:**  
 Power BI, SQL, Excel, Data Analysis, Business Intelligence, Data Visualization.
 
-**LinkedIn:** [Add Link](YOUR-LINKEDIN-URL)  
-**GitHub:** [Add Link](YOUR-GITHUB-URL)
+**LinkedIn:** https://www.linkedin.com/in/evans-kipkirui-7aba982bb/  
+**GitHub:** https://github.com/evanskipkirui202
