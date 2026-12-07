@@ -168,6 +168,6 @@ Data Analyst
 
 **Skills:**  
 Power BI, SQL, Excel, Data Analysis, Business Intelligence, Data Visualization.
-
+**Email:**  evanskipkirui202@gmail.com
 **LinkedIn:** https://www.linkedin.com/in/evans-kipkirui-7aba982bb/  
 **GitHub:** https://github.com/evanskipkirui202
