@@ -175,6 +175,8 @@ Calendar Table Design,
 Star Schema Implementation,
 Dimensional Modeling  
 **Repository Structure**    
+
+```text
 Sales-Intelligence-Analytics/
 │
 ├── PowerBI File/
@@ -196,19 +198,21 @@ Sales-Intelligence-Analytics/
 │   ├── Moving Average Analysis.png
 │   └── Executive Dashboard.png  
 │
-└── README.md    
+└── README.md
+```
+  
 Author
 Evans Kipkirui
 Data Analyst  
 
 Skills:  
 
-Power BI
-SQL
-Excel
-Data Analysis
-Business Intelligence
-Data Visualization  
+Power BI,
+SQL,
+Excel,
+Data Analysis,
+Business Intelligence,
+Data Visualization . 
 LinkedIn:   
 
 GitHub:
