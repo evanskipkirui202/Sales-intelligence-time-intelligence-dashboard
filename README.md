@@ -18,17 +18,17 @@ Organizations need visibility into sales performance across products, sales team
 + Are sales improving or declining over time?
 + What long-term trends exist beneath short-term fluctuations?
 + Which locations contribute the most revenue?
-**Solution Architecture**
+**Solution Architecture**  
 Data Model
 The solution follows a Star Schema design.
 
-**Fact Table**
+**Fact Table**  
 Shipments
-**Dimension Tables**
+**Dimension Tables**  
 Calendar
 Products
 Sales Persons
-**Key Relationships**
+**Key Relationships**  
 Shipments fact table connects with:
 
 Calendar Table
@@ -36,14 +36,14 @@ Products Table
 Sales Person Table
 This structure enables efficient filtering, aggregation, and Time Intelligence calculations.
 
-**Tools Used**
+**Tools Used**  
 Power BI Desktop
 DAX (Data Analysis Expressions)
 Power Query
 Data Modeling
 Time Intelligence
 Dimensional Modeling (Star Schema)
-**Analytics Implemented**
+**Analytics Implemented**  
 Time Intelligence
 Year-to-Date (YTD) Sales
 Quarter-to-Date (QTD) Sales
@@ -63,7 +63,7 @@ Shipment Growth Analysis
 Executive Reporting
 Executive Overview Dashboard
 Executive KPI Reporting
-**Dashboard Pages**
+**Dashboard Pages**  
 1. Executive Overview
 Provides a high-level view of organizational performance.
 
@@ -134,7 +134,7 @@ Product Performance
 Revenue Distribution
 YTD Analysis
 Comparative Performance Metrics
-**Key DAX Concepts Demonstrated**
+**Key DAX Concepts Demonstrated**  
 This project demonstrates practical application of:
 
 CALCULATE()
@@ -146,7 +146,7 @@ Moving Average Measures
 Growth Measures
 Context Transition
 Filter Context
-**Business Insights Generated**
+**Business Insights Generated**  
 The dashboard enables stakeholders to:
 
 Monitor organizational sales performance.
@@ -156,7 +156,7 @@ Analyze location-based revenue distribution.
 Detect performance trends over time.
 Compare current performance against historical periods.
 Support strategic decision-making through executive reporting.
-**Skills Demonstrated**
+**Skills Demonstrated**  
 Business Intelligence
 KPI Development
 Executive Reporting
@@ -174,17 +174,17 @@ Data Management
 Calendar Table Design
 Star Schema Implementation
 Dimensional Modeling
-**Repository Structure**
+**Repository Structure**  
 Sales-Intelligence-Analytics/
 │
 ├── PowerBI File/
-│   └── Evans Kipkirui - Sales Intelligence Dashboard.pbix
+│   └── Evans Kipkirui - Sales Intelligence Dashboard.pbix  
 │
 ├── Data/
 │   ├── Shipments Table.xlsx
 │   ├── Products Table.xlsx
 │   ├── Sales Person Table.xlsx
-│   └── Calendar Table.xlsx
+│   └── Calendar Table.xlsx  
 │
 ├── Screenshots/
 │   ├── Executive Overview.png
@@ -196,7 +196,7 @@ Sales-Intelligence-Analytics/
 │   ├── Moving Average Analysis.png
 │   └── Executive Dashboard.png
 │
-└── README.md
+└── README.md  
 Author
 Evans Kipkirui
 Data Analyst
