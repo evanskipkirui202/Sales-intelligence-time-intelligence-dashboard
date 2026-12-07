@@ -23,11 +23,11 @@ Data Model
 The solution follows a Star Schema design.
 
 **Fact Table**  
-Shipments
+Shipments  
 **Dimension Tables**  
 Calendar
 Products
-Sales Persons
+Sales Persons  
 **Key Relationships**  
 Shipments fact table connects with:
 
@@ -42,7 +42,7 @@ DAX (Data Analysis Expressions)
 Power Query
 Data Modeling
 Time Intelligence
-Dimensional Modeling (Star Schema)
+Dimensional Modeling (Star Schema)  
 **Analytics Implemented**  
 Time Intelligence
 Year-to-Date (YTD) Sales
@@ -62,8 +62,8 @@ Salesperson Performance
 Shipment Growth Analysis
 Executive Reporting
 Executive Overview Dashboard
-Executive KPI Reporting
-**Dashboard Pages**  
+Executive KPI Reporting  
+**Dashboard Pages**    
 1. Executive Overview
 Provides a high-level view of organizational performance.
 
