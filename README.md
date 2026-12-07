@@ -76,7 +76,7 @@ Insights
 Sales trends
 Shipment trends
 Top products
-Business performance summary
+Business performance summary  
 2. Time Intelligence Analysis
 Focuses on period-based business analysis.
 
@@ -88,7 +88,7 @@ Growth %
 Analysis
 Current vs YTD Performance
 Current vs QTD Performance
-Revenue by Category
+Revenue by Category  
 3. Salesperson Performance
 Evaluates individual sales contributions.
 
@@ -96,35 +96,35 @@ Analysis
 Sales by salesperson
 Shipment performance
 Shipment growth ranking
-Performance comparison
+Performance comparison  
 4. Product Performance Analysis
 Measures product contribution and growth.
 
 Analysis
 Shipment volume by product
 Product growth trends
-Product comparison analysis
+Product comparison analysis  
 5. Historical Performance Analysis
 Compares current performance against historical periods.
 
 Analysis
 Current Month vs Previous Month
 Current Month vs N-Month Period
-Shipment growth trends
+Shipment growth trends  
 6. Year-over-Year Analysis
 Measures business growth against prior years.
 
 Analysis
 Current Sales vs Previous Year Sales
 Revenue by Location
-Growth Analysis
+Growth Analysis  
 7. Moving Average Analysis
 Identifies underlying sales trends by smoothing short-term fluctuations.
 
 Analysis
 Moving Average Trend
 Sales Trend Comparison
-Trend Stability Assessment
+Trend Stability Assessment  
 8. Executive Dashboard
 Provides a consolidated executive-level reporting view.
 
@@ -133,8 +133,8 @@ Sales Trends
 Product Performance
 Revenue Distribution
 YTD Analysis
-Comparative Performance Metrics
-**Key DAX Concepts Demonstrated**  
+Comparative Performance Metrics  
+**Key DAX Concepts Demonstrated**     
 This project demonstrates practical application of:
 
 CALCULATE()
