@@ -1,11 +1,11 @@
-**Sales Intelligence & Time Intelligence Analytics Solution**
-An end-to-end Power BI Business Intelligence project featuring Time Intelligence, Year-over-Year Analysis, Historical Performance Tracking, Moving Average Analytics, Product Performance Monitoring, Salesperson Analysis, and Executive Reporting
-**Overview**
+**Sales Intelligence & Time Intelligence Analytics Solution**  
+An end-to-end Power BI Business Intelligence project featuring Time Intelligence, Year-over-Year Analysis, Historical Performance Tracking, Moving Average Analytics, Product Performance Monitoring, Salesperson Analysis, and Executive Reporting  
+**Overview**  
 This project is an end-to-end Business Intelligence solution developed in Power BI to analyze sales performance, shipment activity, product performance, salesperson effectiveness, historical trends, and executive-level business insights.
 
-The solution uses a dimensional data model (Star Schema), advanced DAX calculations, and Time Intelligence functions to transform transactional shipment data into actionable business insights.
+The solution uses a dimensional data model (Star Schema), advanced DAX calculations, and Time Intelligence functions to transform transactional shipment data into actionable business insights.  
 
-**Business Problem**
+**Business Problem**  
 Organizations need visibility into sales performance across products, sales teams, locations, and time periods.
 
 **This solution was developed to answer key business questions:**
