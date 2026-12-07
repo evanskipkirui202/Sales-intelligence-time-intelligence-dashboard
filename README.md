@@ -145,8 +145,8 @@ SAMEPERIODLASTYEAR()
 Moving Average Measures
 Growth Measures
 Context Transition
-Filter Context
-**Business Insights Generated**  
+Filter Context  
+**Business Insights Generated**    
 The dashboard enables stakeholders to:
 
 Monitor organizational sales performance.
@@ -155,8 +155,8 @@ Evaluate salesperson effectiveness.
 Analyze location-based revenue distribution.
 Detect performance trends over time.
 Compare current performance against historical periods.
-Support strategic decision-making through executive reporting.
-**Skills Demonstrated**  
+Support strategic decision-making through executive reporting.  
+**Skills Demonstrated**    
 Business Intelligence
 KPI Development
 Executive Reporting
@@ -173,18 +173,18 @@ Visual Analytics
 Data Management
 Calendar Table Design
 Star Schema Implementation
-Dimensional Modeling
-**Repository Structure**  
+Dimensional Modeling  
+**Repository Structure**    
 Sales-Intelligence-Analytics/
 │
 ├── PowerBI File/
-│   └── Evans Kipkirui - Sales Intelligence Dashboard.pbix  
+│   └── Evans Kipkirui - Sales Intelligence Dashboard.pbix    
 │
 ├── Data/
 │   ├── Shipments Table.xlsx
 │   ├── Products Table.xlsx
 │   ├── Sales Person Table.xlsx
-│   └── Calendar Table.xlsx  
+│   └── Calendar Table.xlsx    
 │
 ├── Screenshots/
 │   ├── Executive Overview.png
@@ -194,21 +194,21 @@ Sales-Intelligence-Analytics/
 │   ├── Historical Performance Analysis.png
 │   ├── Year-over-Year Analysis.png
 │   ├── Moving Average Analysis.png
-│   └── Executive Dashboard.png
+│   └── Executive Dashboard.png  
 │
-└── README.md  
+└── README.md    
 Author
 Evans Kipkirui
-Data Analyst
+Data Analyst  
 
-Skills:
+Skills:  
 
 Power BI
 SQL
 Excel
 Data Analysis
 Business Intelligence
-Data Visualization
-LinkedIn: 
+Data Visualization  
+LinkedIn:   
 
 GitHub:
