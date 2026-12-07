@@ -201,18 +201,13 @@ Sales-Intelligence-Analytics/
 └── README.md
 ```
   
-Author
-Evans Kipkirui
+## Author
+
+**Evans Kipkirui**  
 Data Analyst  
 
-Skills:  
+**Skills:**  
+Power BI, SQL, Excel, Data Analysis, Business Intelligence, Data Visualization.
 
-Power BI,
-SQL,
-Excel,
-Data Analysis,
-Business Intelligence,
-Data Visualization . 
-LinkedIn:   
-
-GitHub:
+**LinkedIn:**   
+**GitHub:** 
