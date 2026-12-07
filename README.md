@@ -25,154 +25,154 @@ The solution follows a Star Schema design.
 **Fact Table**  
 Shipments  
 **Dimension Tables**  
-Calendar
-Products
+Calendar,
+Products,
 Sales Persons  
 **Key Relationships**  
 Shipments fact table connects with:
 
-Calendar Table
-Products Table
-Sales Person Table
+Calendar Table,
+Products Table,
+Sales Person Table.
 This structure enables efficient filtering, aggregation, and Time Intelligence calculations.
 
 **Tools Used**  
-Power BI Desktop
-DAX (Data Analysis Expressions)
-Power Query
-Data Modeling
-Time Intelligence
-Dimensional Modeling (Star Schema)  
+Power BI Desktop,
+DAX (Data Analysis Expressions),
+Power Query,
+Data Modeling,
+Time Intelligence,
+Dimensional Modeling (Star Schema).  
 **Analytics Implemented**  
-Time Intelligence
-Year-to-Date (YTD) Sales
-Quarter-to-Date (QTD) Sales
-Previous Year Sales
-Year-over-Year Growth %
-Trend Analysis
-Monthly Sales Trends
-Daily Shipment Trends
-Monthly Shipment Trends
-Historical Shipment Comparisons
-Statistical Analysis
-Moving Average Analysis
-Performance Analysis
-Product Performance
-Salesperson Performance
-Shipment Growth Analysis
-Executive Reporting
-Executive Overview Dashboard
-Executive KPI Reporting  
+Time Intelligence,
+Year-to-Date (YTD) Sales,
+Quarter-to-Date (QTD) Sales,
+Previous Year Sales,
+Year-over-Year Growth %,
+Trend Analysis,
+Monthly Sales Trends,
+Daily Shipment Trends,
+Monthly Shipment Trends,
+Historical Shipment Comparisons,
+Statistical Analysis,
+Moving Average Analysis,
+Performance Analysis,
+Product Performance,
+Salesperson Performance,
+Shipment Growth Analysis,
+Executive Reporting,
+Executive Overview Dashboard,
+Executive KPI Reporting,  
 **Dashboard Pages**    
 1. Executive Overview
 Provides a high-level view of organizational performance.
 
 KPIs
-Total Sales
-Shipment Count
-Year-to-Date Sales
-Previous Year Sales
-Insights
-Sales trends
-Shipment trends
-Top products
+Total Sales,
+Shipment Count,
+Year-to-Date Sales,
+Previous Year Sales,
+Insights,
+Sales trends,
+Shipment trends,
+Top products,
 Business performance summary  
 2. Time Intelligence Analysis
 Focuses on period-based business analysis.
 
-KPIs
-Sales
-YTD Sales
-QTD Sales
-Growth %
-Analysis
-Current vs YTD Performance
-Current vs QTD Performance
+KPIs,
+Sales,
+YTD Sales,
+QTD Sales,
+Growth %,
+Analysis,
+Current vs YTD Performance,
+Current vs QTD Performance,
 Revenue by Category  
 3. Salesperson Performance
 Evaluates individual sales contributions.
 
-Analysis
-Sales by salesperson
-Shipment performance
-Shipment growth ranking
+Analysis,
+Sales by salesperson,
+Shipment performance,
+Shipment growth ranking,
 Performance comparison  
 4. Product Performance Analysis
 Measures product contribution and growth.
 
-Analysis
-Shipment volume by product
-Product growth trends
-Product comparison analysis  
+Analysis,
+Shipment volume by product,
+Product growth trends,
+Product comparison analysis,  
 5. Historical Performance Analysis
 Compares current performance against historical periods.
 
-Analysis
-Current Month vs Previous Month
-Current Month vs N-Month Period
+Analysis,
+Current Month vs Previous Month,
+Current Month vs N-Month Period,
 Shipment growth trends  
 6. Year-over-Year Analysis
 Measures business growth against prior years.
 
-Analysis
-Current Sales vs Previous Year Sales
-Revenue by Location
-Growth Analysis  
+Analysis,
+Current Sales vs Previous Year Sales,
+Revenue by Location,
+Growth Analysis  ,
 7. Moving Average Analysis
 Identifies underlying sales trends by smoothing short-term fluctuations.
 
-Analysis
-Moving Average Trend
-Sales Trend Comparison
-Trend Stability Assessment  
+Analysis,
+Moving Average Trend,
+Sales Trend Comparison,
+Trend Stability Assessment , 
 8. Executive Dashboard
 Provides a consolidated executive-level reporting view.
 
 Includes
-Sales Trends
-Product Performance
-Revenue Distribution
-YTD Analysis
+Sales Trends,
+Product Performance,
+Revenue Distribution,
+YTD Analysis,
 Comparative Performance Metrics  
 **Key DAX Concepts Demonstrated**     
 This project demonstrates practical application of:
 
-CALCULATE()
-DIVIDE()
-TOTALYTD()
-DATESYTD()
-SAMEPERIODLASTYEAR()
-Moving Average Measures
-Growth Measures
-Context Transition
+CALCULATE(),
+DIVIDE(),
+TOTALYTD(),
+DATESYTD(),
+SAMEPERIODLASTYEAR(),
+Moving Average Measures,
+Growth Measures,
+Context Transition,
 Filter Context  
 **Business Insights Generated**    
 The dashboard enables stakeholders to:
 
-Monitor organizational sales performance.
-Identify top-performing products.
-Evaluate salesperson effectiveness.
-Analyze location-based revenue distribution.
-Detect performance trends over time.
-Compare current performance against historical periods.
-Support strategic decision-making through executive reporting.  
++ Monitor organizational sales performance.
++ Identify top-performing products.
++ Evaluate salesperson effectiveness.
++ Analyze location-based revenue distribution.
++ Detect performance trends over time.
++ Compare current performance against historical periods.
++ Support strategic decision-making through executive reporting.  
 **Skills Demonstrated**    
-Business Intelligence
-KPI Development
-Executive Reporting
-Dashboard Design
-Data Analytics
-Trend Analysis
-Comparative Analysis
-Performance Analysis
-Power BI
-Data Modeling
-DAX Development
-Time Intelligence
-Visual Analytics
-Data Management
-Calendar Table Design
-Star Schema Implementation
+Business Intelligence,
+KPI Development,
+Executive Reporting,
+Dashboard Design,
+Data Analytics,
+Trend Analysis,
+Comparative Analysis,
+Performance Analysis,
+Power BI,
+Data Modeling,
+DAX Development,
+Time Intelligence,
+Visual Analytics,
+Data Management,
+Calendar Table Design,
+Star Schema Implementation,
 Dimensional Modeling  
 **Repository Structure**    
 Sales-Intelligence-Analytics/
