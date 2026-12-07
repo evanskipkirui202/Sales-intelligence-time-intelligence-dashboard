@@ -10,14 +10,14 @@ Organizations need visibility into sales performance across products, sales team
 
 **This solution was developed to answer key business questions:**
 
-How is the business performing overall?
-What are current Year-to-Date sales results?
-How do current sales compare with previous periods?
-Which products contribute the most to shipment volume?
-Which salespeople drive performance?
-Are sales improving or declining over time?
-What long-term trends exist beneath short-term fluctuations?
-Which locations contribute the most revenue?
+.How is the business performing overall?
+.What are current Year-to-Date sales results?
+.How do current sales compare with previous periods?
+.Which products contribute the most to shipment volume?
+.Which salespeople drive performance?
+.Are sales improving or declining over time?
+.What long-term trends exist beneath short-term fluctuations?
+.Which locations contribute the most revenue?
 **Solution Architecture**
 Data Model
 The solution follows a Star Schema design.
